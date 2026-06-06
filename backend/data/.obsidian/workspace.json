@@ -1,0 +1,161 @@
+{
+  "main": {
+    "id": "e1e4ad77d5e5b68e",
+    "type": "split",
+    "children": [
+      {
+        "id": "5f8f40dee355ef1a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e08cfa5375e717cd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "self-study.md",
+                "mode": "preview",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1253cbfb55878a72",
+    "type": "split",
+    "children": [
+      {
+        "id": "bb2fa0e73e6d8bba",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6258555afa9e3720",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "68e0ea0c6eec778a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "5492e2007f285452",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1f14ab94109abf11",
+    "type": "split",
+    "children": [
+      {
+        "id": "d18d349ec28603ec",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0d7525cb629533fa",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "self-study.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "2750c6cc8231680e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "self-study.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "ca5d5c0a8e8eb217",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "73b74b0c4a5cbd6c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "self-study.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "e08cfa5375e717cd",
+  "lastOpenFiles": [
+    "wiki/language-learning/travel-holiday.md",
+    "wiki/language-learning/ielts-speaking.md",
+    "ielts-vocabulary.md",
+    "keyword-learning.md",
+    "work-life-balance.md",
+    "self-study.md",
+    "recording-practice.md",
+    "goal-setting.md",
+    "habit-building.md"
+  ]
+}
